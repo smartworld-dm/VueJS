@@ -140,7 +140,7 @@
     "bundle": "node build/bundle.js && npm run bundle:lib",
     "bundle:dist": "rm -rf dist && webpack --config build/webpack.bundle.conf.js",
     "bundle:lib": "babel src --out-dir lib",
-    "dev": "node build/dev-server.js",
+    "dev": "node init && node build/dev-server.js",
     "docs": "rm -rf docs && mkdir docs && node build/build.js",
     "finish": "npm run lint && npm test && npm run bundle",
     "lint": "eslint --ext .js,.vue src test/unit/specs",

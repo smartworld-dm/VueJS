@@ -6,9 +6,9 @@
   "lang": "en",
   "description": "Created by CSSCODER(Alexander Zidyganov)",
   "scripts": {
-    "start": "cross-env NODE_ENV=development webpack-dev-server --open",
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --open",
-    "build": "cross-env NODE_ENV=production webpack",
+    "start": "node init && cross-env NODE_ENV=development webpack-dev-server --open",
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --open",
+    "build": "node init && cross-env NODE_ENV=production webpack",
     "deploy": "cross-env NODE_ENV=production webpack && node _deploy.js"
   },
   "author": {
